@@ -1,0 +1,26 @@
+[
+  {
+    "id": "b3fd9a6b-8c75-44c4-a729-3bdf1a266e13",
+    "name": "Test Flow",
+    "startTime": "2026-05-13T15:40:54.067Z",
+    "steps": [
+      {
+        "id": "70e0a35a-3f02-4c63-af8e-04940a0bc553",
+        "type": "click",
+        "element": {
+          "tagName": "BUTTON",
+          "text": "Login"
+        },
+        "locators": {
+          "xpath": "//button[@id='login']",
+          "css": "#login"
+        },
+        "url": "http://example.com/login",
+        "stepNumber": 1
+      }
+    ],
+    "status": "completed",
+    "userId": "test",
+    "endTime": "2026-05-13T15:41:09.275Z"
+  }
+]

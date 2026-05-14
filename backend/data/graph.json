@@ -1,0 +1,45 @@
+{
+  "goals": {},
+  "sessions": {
+    "b3fd9a6b-8c75-44c4-a729-3bdf1a266e13": {
+      "name": "Test Flow",
+      "goal": null,
+      "timestamp": "2026-05-13T15:40:54.067Z",
+      "stepCount": 1,
+      "startPage": "http://example.com/login",
+      "endPage": "http://example.com/login",
+      "steps": [
+        {
+          "index": 0,
+          "action": "click",
+          "element": "BUTTON",
+          "xpath": "//button[@id='login']",
+          "css": "#login",
+          "text": "Login",
+          "url": "http://example.com/login",
+          "screenshotUrl": "",
+          "value": ""
+        }
+      ]
+    }
+  },
+  "elements": {
+    "//button[@id='login']": {
+      "type": "BUTTON",
+      "text": "Login",
+      "css": "#login",
+      "sessions": [
+        "b3fd9a6b-8c75-44c4-a729-3bdf1a266e13"
+      ]
+    }
+  },
+  "pages": {
+    "http://example.com/login": {
+      "sessions": [
+        "b3fd9a6b-8c75-44c4-a729-3bdf1a266e13"
+      ],
+      "goals": []
+    }
+  },
+  "transitions": {}
+}

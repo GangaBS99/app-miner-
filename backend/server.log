@@ -1,0 +1,12 @@
+🚀 Backend server running on http://localhost:5000
+📁 Uploads directory: d:\react-ui-flow-recorder\backend\uploads
+🤖 Gemini API Key: ✅ Configured
+🧠 ChromaDB URL: http://localhost:8000
+No embedding function configuration found for collection schema deserialization. 'add' and 'query' will fail unless you provide them embeddings directly.
+No embedding function configuration found for collection schema deserialization. 'add' and 'query' will fail unless you provide them embeddings directly.
+No embedding function configuration found for collection ui_flows. 'add' and 'query' will fail unless you provide them embeddings directly.
+📊 ChromaDB collection ready: ui_flows
+📊 RAG indexed session b3fd9a6b-8c75-44c4-a729-3bdf1a266e13: {
+  vector: '[GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/embedding-001:embedContent: [400 Bad Request] API key not valid. Please pass a valid API key. [{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","domain":"googleapis.com","metadata":{"service":"generativelanguage.googleapis.com"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"API key not valid. Please pass a valid API key."}]',
+  graph: 'ok'
+}
